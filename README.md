@@ -1,11 +1,11 @@
-# 📝 Django Blog API
+#  Django Blog API
 
 A simple blog-style REST API built with Django REST Framework and JWT auth.
 
 Users can register, get a token, and create posts.  
 Only the author of a post can update or delete it.
 
-## 🚀 Features
+##  Features
 
 - JWT auth (access / refresh tokens)
 - Register new users via API (`/api/register/`)
@@ -16,7 +16,7 @@ Only the author of a post can update or delete it.
 - Read-only access (GET) allowed without auth
 - Admin panel at `/admin/`
 
-## 📚 Endpoints
+##  Endpoints
 
 ### Auth
 **Register**
